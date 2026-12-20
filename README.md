@@ -8,7 +8,7 @@
 
 https://github.com/user-attachments/assets/86ad05f5-7a5f-4f98-ad2c-502e6623cc6e
 
-Hi ra Darahas!
+
 
 This repository contains the **Cucumber Disease Diagnostic Lab**, a deep learning-powered platform designed to identify common diseases in cucumber leaves. By utilizing state-of-the-art Convolutional Neural Networks (CNNs) and Hybrid architectures, the system provides real-time diagnostic reports and actionable treatment plans to assist in crop management.
 
